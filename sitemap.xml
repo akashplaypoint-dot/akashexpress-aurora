@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://akashplaypoint-dot.github.io/akashexpress-aurora/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://akashplaypoint-dot.github.io/akashexpress-aurora/akash-kumar-sorkar.jpg</image:loc>
+      <image:title>Akash Kumar Sorkar (AKASH Express) — Founder and Full-Stack Developer</image:title>
+    </image:image>
+  </url>
+</urlset>
